@@ -1,0 +1,242 @@
+:root {
+    --primary: #163c7d;
+    --secondary: #216ACF;
+    --accent: #F59E0B;
+    --light: #F5F8FC;
+    --text: #263445;
+    --head: 'Sora', sans-serif;
+    --body: 'Source Sans 3', sans-serif;
+    --space: 5rem;
+    --radius: 1rem
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 74px
+}
+
+body {
+    font-family: var(--body);
+    color: var(--text);
+    font-size: 1.075rem
+}
+
+h1,
+h2,
+h3,
+.navbar-brand,
+.h5,
+.h6 {
+    font-family: var(--head);
+    color: var(--primary)
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.12
+}
+
+h2 {
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+    margin-bottom: 1rem
+}
+
+h3 {
+    font-size: 1.15rem
+}
+
+section {
+    padding: var(--space) 0
+}
+
+.tint {
+    background: var(--light)
+}
+
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 12px #102a5614
+}
+
+.navbar-brand {
+    font-size: 1.05rem;
+    font-weight: 700
+}
+
+.nav-link.active {
+    color: var(--secondary) !important;
+    box-shadow: inset 0 -3px var(--accent)
+}
+
+.btn {
+    font-weight: 600;
+    border-radius: .6rem;
+    min-height: 44px
+}
+
+.btn-accent {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-hover-bg: #ffb52e;
+    --bs-btn-active-bg: #ffb52e;
+    --bs-btn-color: var(--light);
+    --bs-btn-hover-color: var(--light)
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--secondary);
+    --bs-btn-border-color: var(--secondary);
+    --bs-btn-hover-bg: var(--primary)
+}
+
+.hero,
+.cta,
+footer {
+    background: var(--primary);
+    color: #fff
+}
+
+.hero {
+    background: radial-gradient(circle at 90% 10%, #216acf 0, transparent 45%), var(--primary)
+}
+
+.hero h1,
+.cta h2,
+footer .h5,
+footer .h6 {
+    color: #fff
+}
+
+.hero li i {
+    color: var(--accent)
+}
+
+.frame {
+    border-radius: 2rem 2rem 6rem 2rem;
+    overflow: hidden;
+    box-shadow: 18px 18px 0 var(--accent);
+    margin-right: 18px
+}
+
+.info {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem
+}
+
+.info>i,
+.card i {
+    font-size: 1.8rem;
+    color: var(--secondary)
+}
+
+.card {
+    border: 0;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px #102a5612;
+    transition: translate .25s
+}
+
+.card:hover {
+    translate: 0 -6px
+}
+
+.tile {
+    border: 0;
+    padding: 0;
+    width: 100%;
+    overflow: hidden;
+    border-radius: var(--radius)
+}
+
+.tile img {
+    width: 100%;
+    height: auto;
+    transition: scale .35s
+}
+
+.tile:hover img {
+    scale: 1.07
+}
+
+.contact li {
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    padding: 3rem 0 3rem
+}
+
+footer a {
+    display: block;
+    color: #d5e2f7;
+    text-decoration: none;
+    padding: .15rem 0
+}
+
+.float {
+    position: fixed;
+    right: 1rem;
+    width: 52px;
+    height: 52px;
+    border: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    z-index: 1030;
+    box-shadow: 0 6px 18px #0004;
+    color: #fff
+}
+
+.float[hidden] {
+    display: none
+}
+
+.wa {
+    bottom: 1rem;
+    background: #128C4A
+}
+
+.top {
+    bottom: 5rem;
+    background: var(--secondary)
+}
+
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px
+}
+
+.js .reveal {
+    opacity: 0;
+    translate: 0 24px;
+    transition: opacity .6s, translate .6s
+}
+
+.js .reveal.show {
+    opacity: 1;
+    translate: 0
+}
+
+@media(max-width:767px) {
+    :root {
+        --space: 3.5rem
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    * {
+        transition: none !important
+    }
+
+    .js .reveal {
+        opacity: 1;
+        translate: 0
+    }
+}
