@@ -9,23 +9,23 @@ const instituteConfig = {
 
 // [icon, name, description]
 const courses = [
-  ["pc-display","Computer Fundamentals","Learn to use a computer, files and the internet with confidence."],
-  ["file-earmark-text","MS Office","Practise Word, Excel and PowerPoint for study and office work."],
-  ["calculator","Tally & Accounting","Understand accounting basics and record entries in Tally."],
-  ["code-slash","Programming & Web Development","Start writing programs and building web pages."],
-  ["palette","Graphic Design","Create posters, banners and other visual designs."],
-  ["phone","Digital Skills","Use email, online services and digital tools safely."],
-  ["mortarboard","Professional Computer Courses","Longer programmes for career-focused learners."]
+  ["pc-display", "Computer Fundamentals", "Build confidence using computers, folders and essential software. Learn internet basics for safe and productive everyday work."],
+  ["file-earmark-text", "MS Office", "Practise Word, Excel and PowerPoint through useful, practical tasks. Develop office-ready skills for study, work and everyday documents."],
+  ["calculator", "Tally & Accounting", "Learn core accounting concepts and the basics of Tally entry. Gain hands-on practice with transactions, records and reports."],
+  ["code-slash", "Programming & Web Development", "Start with programming logic and create simple, useful applications. Build responsive web pages using essential coding tools."],
+  ["palette", "Graphic Design", "Explore the principles of colour, typography and layout. Create posters, banners and digital artwork using design tools."],
+  ["phone", "Digital Skills", "Use email, online services and digital tools confidently and safely. Improve your communication and productivity in the digital world."],
+  ["mortarboard", "Professional Computer Courses", "Join longer, career-focused programmes built around practical skills. Prepare for workplace tools and advance with guided training."]
 ];
 const features = [
-  ["tools","Practical Learning","Learn by doing, with hands-on exercises."],
-  ["people","Student-Focused Teaching","Teaching that keeps the learner at the centre."],
-  ["graph-up-arrow","Skill Development","Build abilities step by step."],
-  ["house-heart","Supportive Learning Environment","A place where questions are welcome."],
-  ["briefcase","Career-Oriented Education","Skills chosen with work in mind."],
-  ["compass","Professional Guidance","Help in choosing your next step."]
+  ["tools", "Practical Learning", "Learn by doing, with hands-on exercises."],
+  ["people", "Student-Focused Teaching", "Teaching that keeps the learner at the centre."],
+  ["graph-up-arrow", "Skill Development", "Build abilities step by step."],
+  ["house-heart", "Supportive Learning Environment", "A place where questions are welcome."],
+  ["briefcase", "Career-Oriented Education", "Skills chosen with work in mind."],
+  ["compass", "Professional Guidance", "Help in choosing your next step."]
 ];
-const gallery = ["Computer Laboratory","Classroom Learning","Student Activities","Training Sessions","Institute Events","Learning Environment"];
+const gallery = ["Computer Laboratory", "Classroom Learning", "Student Activities", "Training Sessions", "Institute Events", "Learning Environment"];
 
 const $ = s => document.querySelector(s);
 const card = ([icon, name, text], extra = "") => `<div class="col-sm-6 col-lg-4 reveal"><article class="card h-100"><div class="card-body p-4 d-flex flex-column"><i class="bi bi-${icon}" aria-hidden="true"></i><h3 class="mt-3">${name}</h3><p>${text}</p>${extra}</div></article></div>`;
